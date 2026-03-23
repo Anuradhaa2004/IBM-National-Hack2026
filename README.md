@@ -138,14 +138,3 @@ npm run dev
     "sales": { "seo": "...", "instagram": "...", "linkedin": "...", "tags": [...] }
   }
 }
-```
-
-## Troubleshooting
-
-- **MongoDB connection failed:** Ensure MongoDB is running locally or check your connection string
-- **Email not sending:** Verify Gmail App Password is correct and 2FA is enabled
-- **AI API errors:** Check that your API keys are valid and have available credits
-
-## License
-
-MIT
